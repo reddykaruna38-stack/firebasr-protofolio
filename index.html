@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <h2 id="nav-name">Portfolio</h2>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="login.html" class="admin-link">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <img id="profile-img" src="https://via.placeholder.com/200" alt="Profile">
+      <h1 id="profile-name">Your Name</h1>
+      <h3 id="profile-title">Your Role</h3>
+      <p id="profile-bio">Short bio goes here...</p>
+      <a id="resume-btn" href="#" target="_blank" class="btn-primary">Download Resume</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p id="about-desc">Loading...</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div id="skills-container" class="skills-grid"></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div id="projects-container" class="card-grid"></div>
+    </div>
+  </section>
+
+  <section id="certificates" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Certificates</h2>
+      <div id="certificates-container" class="card-grid"></div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div id="education-container" class="timeline"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Email:</strong> <span id="contact-email">-</span></p>
+          <p><strong>Phone:</strong> <span id="contact-phone">-</span></p>
+          <p><strong>Location:</strong> <span id="contact-location">-</span></p>
+        </div>
+        <div class="social-links" id="social-links"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="footer-year"></span> <span id="footer-name">Your Name</span>. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="portfolio.js"></script>
+</body>
+</html>
